@@ -1,0 +1,1 @@
+# AI Consent Framework\n\nAI Consent Framework - Evidence-based systemic critique.\n\nKeywords: ai, consent, framework\n\nView full investigation: https://ai-labor-truth.manus.space
